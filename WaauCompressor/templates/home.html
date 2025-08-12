@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+
+{% block title %}Home - WAUU Compressor{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-75">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold text-primary mb-4">
+                    <i class="fas fa-compress-alt me-3"></i>
+                    WAUU Compressor
+                </h1>
+                <p class="lead text-muted mb-4">
+                    An efficient file compression and decompression tool designed for academic excellence at West African Union University.
+                </p>
+                <div class="features mb-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-file-pdf text-danger me-2"></i>
+                                <strong>PDF Compression</strong>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-image text-success me-2"></i>
+                                <strong>Image Optimization</strong>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-file-alt text-info me-2"></i>
+                                <strong>Text Compression</strong>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-expand-arrows-alt text-warning me-2"></i>
+                                <strong>Easy Decompression</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="{{ url_for('compressor') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-upload me-2"></i>
+                    Start Compressing Files
+                </a>
+            </div>
+            <div class="col-lg-6 text-center">
+                <div class="feature-showcase">
+                    <div class="showcase-icon mb-4">
+                        <i class="fas fa-bolt fa-5x text-primary"></i>
+                    </div>
+                    <h3 class="text-primary">Fast & Efficient</h3>
+                    <p class="text-muted">Compress your files quickly with optimal results</p>
+                    <div class="stats-badges">
+                        <span class="badge bg-success fs-6 px-3 py-2 me-2">
+                            <i class="fas fa-chart-line me-2"></i>
+                            Up to 70% Size Reduction
+                        </span>
+                        <span class="badge bg-info fs-6 px-3 py-2">
+                            <i class="fas fa-clock me-2"></i>
+                            Instant Processing
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="about-section">
+                <h2 class="text-center mb-4">About WAUU Compressor</h2>
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-rocket fa-3x text-primary mb-3"></i>
+                                <h5 class="card-title">High Performance</h5>
+                                <p class="card-text">Efficiently compress files while maintaining quality and reducing file sizes for optimal storage and transfer.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-shield-alt fa-3x text-success mb-3"></i>
+                                <h5 class="card-title">Secure Processing</h5>
+                                <p class="card-text">Your files are processed securely with automatic cleanup and no permanent storage on our servers.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-mobile-alt fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Mobile Friendly</h5>
+                                <p class="card-text">Access the compressor from any device with our responsive design that works on desktop and mobile.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="fas fa-graduation-cap fa-3x text-warning mb-3"></i>
+                                <h5 class="card-title">Academic Excellence</h5>
+                                <p class="card-text">Built as part of degree completion at WAUU, demonstrating practical application of computer science principles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="bg-light py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h3 class="mb-3">Ready to compress your files?</h3>
+                <p class="text-muted mb-4">Upload your PDF, image, or text files and get optimized versions in seconds.</p>
+                <a href="{{ url_for('compressor') }}" class="btn btn-outline-primary">
+                    <i class="fas fa-arrow-right me-2"></i>
+                    Go to Compressor
+                </a>
+            </div>
+            <div class="col-lg-6 text-center">
+                <div class="supported-formats">
+                    <h5 class="mb-3">Supported Formats</h5>
+                    <div class="format-badges">
+                        <span class="badge bg-danger me-2 mb-2">PDF</span>
+                        <span class="badge bg-success me-2 mb-2">JPG</span>
+                        <span class="badge bg-success me-2 mb-2">PNG</span>
+                        <span class="badge bg-success me-2 mb-2">GIF</span>
+                        <span class="badge bg-info me-2 mb-2">TXT</span>
+                        <span class="badge bg-info me-2 mb-2">MD</span>
+                        <span class="badge bg-info me-2 mb-2">CSV</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

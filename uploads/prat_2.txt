@@ -1,0 +1,88 @@
+                                               TABLE OF CONTENTS
+
+
+	Title page
+	Approval   Page
+	Dedication 
+	Acknowledgment
+	Table of Contents
+	Abstract 
+
+     CHAPTER ONE 
+      INTRODUCTION 
+	1.1 Introduction
+	1.2 Background of Study 
+	1.  Statement of the Problem
+	1.4 Aim and Objective of the Study
+	1.5 Significance of Study
+	1.6 Scope of Study
+	1.7 Limitation of the Study
+	1.8 Definition of Terms 
+
+       CHAPTER TWO
+	2.0 Literature review
+	2.1 Introduction
+
+    
+
+       CHAPTER THREE
+       SYSTEM ANALYSIS AND DESIGN 
+	3.1 Methodology Adopted
+	3.1.1 	Problem Identification Using SSADM
+	3.2 Analysis of the Existing System
+	3.2.1 Dataflow of the Existing System
+	3.2.2 Disadvantages of the Existing System 
+	3.2.3 Weakness of the Existing System
+	3.3 Feasibility study
+	3.3.1 Economic Feasibility
+	3.3.2 Technical Feasibility
+	3.3.3 Operational Feasibility
+	3.4 Analysis of the proposed system
+	3.4.1 Data flow Diagram of the Proposed System
+	3.4.2 Advantages of the Proposed System 
+	3.4.3 Justification of the Proposed System 
+	3.5 Functional Requirement 
+	3.5.1 Use Case Diagram Of The Admin /User Privileges 
+	3.6 Data Requirement 
+	3.7 High Level Model of the Proposed System 
+
+
+CHAPTER FOUR 
+SYSTEM DESIGN AND IMPLEMENTATIPON 
+
+	4.1 Objective of the Design
+	4.2 Cohesion and Decomposition High level Model
+	4.3 Control Center / overall Dataflow Diagram 
+	4.3.1 Proposed System Operation Flowchart 
+	4.4 System Specification and Design
+	4.4.1 Input and Output Specification 
+	4.4.2 Database Specification and Design
+	4.4.3 Data Dictionary 
+	4.5 Choice and Justification of Programming Language 
+	4.6 Programming Documentation 
+	4.7 Implementation Techniques  
+	 4.7.1 System Testing  
+	4.8 Programming Module Specification 
+	4.8.1 Installation 
+	4.9 Computer Hardware Minimum Requirement 
+	4.10 Software Requirement 
+	4.11 Personnel / User Training 
+	4.12 File Maintenance Module
+
+     CHAPTER FIVE 
+    SUMMARRY, CONCLUSION AND RECOMMENDATION 
+
+	5.1 Introduction 
+	5.2 Summary
+	5.3 Conclusion 
+	Recommendation 
+
+REFERENCES 
+APPEDIX A – “SOURCE CODE “
+APPENDIX B- “OBJECT PROGRAM”
+
+
+
+
+ 
+

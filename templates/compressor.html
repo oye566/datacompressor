@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+
+{% block title %}Compressor - WAUU Compressor{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="text-center mb-5">
+                <h1 class="display-5 fw-bold text-primary">
+                    <i class="fas fa-file-archive me-3"></i>
+                    File Compressor
+                </h1>
+                <p class="lead text-muted">Upload your files and compress them efficiently</p>
+            </div>
+
+            <div class="card shadow-lg border-0">
+                <div class="card-body p-5">
+                    <form action="{{ url_for('upload_file') }}" method="post" enctype="multipart/form-data" id="uploadForm">
+                        <div class="mb-4">
+                            <label for="operation" class="form-label fw-bold">
+                                <i class="fas fa-cogs me-2"></i>Operation
+                            </label>
+                            <select class="form-select" id="operation" name="operation" required>
+                                <option value="compress" selected>Compress File</option>
+                                <option value="decompress">Decompress File</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="file" class="form-label fw-bold">
+                                <i class="fas fa-upload me-2"></i>Select File
+                            </label>
+                            <input type="file" class="form-control" id="file" name="file" required 
+                                   accept=".pdf,.jpg,.jpeg,.png,.gif,.txt,.md,.csv,.log,.gz">
+                            <div class="form-text">
+                                <i class="fas fa-info-circle me-1"></i>
+                                Supported formats: PDF, JPG, PNG, GIF, TXT, MD, CSV, LOG, GZ (for decompression)
+                            </div>
+                        </div>
+
+                        <div class="file-preview mb-4" id="filePreview" style="display: none;">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title">
+                                        <i class="fas fa-file me-2"></i>Selected File
+                                    </h6>
+                                    <p class="card-text mb-1">
+                                        <strong>Name:</strong> <span id="fileName"></span>
+                                    </p>
+                                    <p class="card-text mb-1">
+                                        <strong>Size:</strong> <span id="fileSize"></span>
+                                    </p>
+                                    <p class="card-text mb-0">
+                                        <strong>Type:</strong> <span id="fileType"></span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                                <i class="fas fa-compress-alt me-2"></i>
+                                <span id="submitText">Compress File</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-md-6">
+                    <div class="card border-0 bg-light">
+                        <div class="card-body text-center">
+                            <i class="fas fa-info-circle fa-3x text-info mb-3"></i>
+                            <h5 class="card-title">How it Works</h5>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-arrow-right text-primary me-2"></i>Select your file</li>
+                                <li><i class="fas fa-arrow-right text-primary me-2"></i>Choose operation</li>
+                                <li><i class="fas fa-arrow-right text-primary me-2"></i>Click process</li>
+                                <li><i class="fas fa-arrow-right text-primary me-2"></i>Download result</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 bg-light">
+                        <div class="card-body text-center">
+                            <i class="fas fa-chart-line fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">Compression Benefits</h5>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>Reduce file size</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Faster uploads</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Save storage space</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Maintain quality</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 text-center">
+                <a href="{{ url_for('home') }}" class="btn btn-outline-secondary">
+                    <i class="fas fa-arrow-left me-2"></i>
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
